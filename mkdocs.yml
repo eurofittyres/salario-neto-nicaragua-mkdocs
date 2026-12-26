@@ -1,0 +1,12 @@
+site_name: Salario neto en Nicaragua
+site_description: Guía en español sobre el salario neto en Nicaragua, la cotización del INSS y el impuesto sobre la renta.
+theme:
+  name: mkdocs
+nav:
+  - Inicio: index.md
+
+
+
+
+
+
